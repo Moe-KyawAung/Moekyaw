@@ -1,0 +1,79 @@
+# 👋 Hi, I'm MOE KYAW AUNG
+
+Android Developer • Go Enthusiast • Open Source Contributor
+
+A pragmatic engineer who builds reliable, maintainable backend systems and delightful native Android experiences. I enjoy designing clean APIs, scalable microservices, and expressive mobile UIs. I love mentoring, shipping production-ready software, and contributing to OSS.
+
+---
+
+## 🔭 What I build
+- Production-ready Go services: REST, gRPC, microservices, and event-driven systems.
+- Modern Android apps with Kotlin, Jetpack Compose, MVVM, and solid architecture.
+- Tooling and libraries that make teams more productive (auth, observability, security).
+- Proof-of-concepts in AI / CV when the problem calls for it.
+
+---
+
+## ✨ Highlights
+- Strong focus on clean architecture, observability, and scalable infrastructure.
+- Experience with Docker, Kubernetes, Redis, PostgreSQL, and gRPC.
+- Comfortable with testing, CI/CD, and production deployments.
+- Active open source contributor — I enjoy writing reusable libraries and documentation.
+
+---
+
+## 🚀 Featured projects
+(If you'd like, tell me which of your repos to list and I’ll pin and expand these)
+
+- **go-grpc-microservices** — Production-grade microservices with gRPC, service mesh, distributed tracing, and K8s configs.
+- **go-security-scanner** — Web security scanner targeting OWASP Top 10 (SQLi, XSS, CSRF).
+- **go-websocket-chat** — Real-time chat with WebSockets, Redis pub/sub, typing indicators, and horizontal scaling.
+- **android-mvvm-app** — Modern Android app with MVVM, Jetpack Compose, Coroutines, Room, and Retrofit.
+- **python-cv-toolkit** — GPU-accelerated computer vision tools (OpenCV + TensorFlow).
+- **android-ui-components** — Shareable Jetpack Compose UI components and animations.
+
+---
+
+## 🛠️ Technologies & tools
+- Languages: Go, Kotlin, Java, Python
+- Backend: gRPC, REST, PostgreSQL, Redis, NATS
+- Mobile: Android (Jetpack Compose, MVVM, Coroutines, Room)
+- Infra/DevOps: Docker, Kubernetes, CI/CD, Helm
+- Observability & Security: Tracing, Metrics, JWT, OAuth2
+
+---
+
+## 💡 How I work
+- Prefer small, testable increments and code reviews.
+- Automate repetitive tasks with CI and scripts.
+- Prioritize reliability, observability, and security by design.
+- Write clear READMEs and good docs so others can reuse and contribute.
+
+---
+
+## 🤝 Open source & contributions
+I maintain and contribute to libraries and tooling, and welcome collaborators. If you want to contribute:
+1. Open an issue describing the problem or feature.
+2. Fork, run tests, implement small incremental changes.
+3. Send a PR with tests and a clear description.
+
+---
+
+## 📫 Get in touch
+I’d love to collaborate or chat about engineering, Android, and Go.
+- Email: moekyawaung@fastmail.com (update me if you prefer another contact)
+- GitHub: (provide your GitHub profile link to include here)
+- LinkedIn / Twitter / Website: (add links to include)
+
+---
+
+## 📌 Want this README tailored to you?
+I can:
+- Auto-generate badges (GitHub stats, language usage).
+- Add a custom hero section (photo, pronouns, location).
+- Expand each featured project with setup/run instructions, screenshots, and contribution guides.
+- Generate a list of recommended repos to pin and a short tagline for each.
+
+---
+
+Thanks for visiting — let’s build something great. ✨
